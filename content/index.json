@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-02-montage-132004",
+    "hook": "Beach Day",
+    "caption": [
+      "",
+      "Goa state of mind 🌊\n\n#beachvibes #goa #summerlook #reels #aigeneratedcharacter"
+    ],
+    "status": "ready",
+    "created": "2026-12-02T13:20:30.926738",
+    "video": "2026-12-02-montage-132004/final.mp4",
+    "poster": "2026-12-02-montage-132004/thumb.jpg"
+  },
+  {
     "id": "2026-12-01-montage-061547",
     "hook": "Watch This",
     "caption": [
@@ -130,17 +142,5 @@
     "created": "2026-11-20T22:25:46.203307",
     "video": "2026-11-20-montage-222520/final.mp4",
     "poster": "2026-11-20-montage-222520/thumb.jpg"
-  },
-  {
-    "id": "2026-11-19-montage-224802",
-    "hook": "Beach Day",
-    "caption": [
-      "",
-      "Goa state of mind 🌊\n\n#beachvibes #goa #summerlook #reels #aigeneratedcharacter"
-    ],
-    "status": "ready",
-    "created": "2026-11-19T22:48:29.575759",
-    "video": "2026-11-19-montage-224802/final.mp4",
-    "poster": "2026-11-19-montage-224802/thumb.jpg"
   }
 ]
