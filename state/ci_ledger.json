@@ -180,10 +180,6 @@
   },
   "published": [
     {
-      "at": "2026-11-10T00:21:56",
-      "platform": "fanvue"
-    },
-    {
       "at": "2026-11-10T11:29:55",
       "platform": "fanvue"
     },
@@ -977,6 +973,10 @@
     },
     {
       "at": "2026-12-31T15:00:39",
+      "platform": "instagram"
+    },
+    {
+      "at": "2026-12-31T21:07:44",
       "platform": "instagram"
     }
   ]
